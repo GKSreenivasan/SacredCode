@@ -1,6 +1,6 @@
 {
   "title": "Angel Numbers",
-  "shortDescription": "Divine Signs Are Always With You",
+  "shortDescription": "A message from the universe",
   "link": "How To Angel Numbers?",
   "data": [
     {
@@ -67,19 +67,22 @@
       "number": "1010",
       "caption": "Opportunities & Expansion",
       "description": "Everything is working out for you. Moving toward a higher purpose.",
-      "affirmation": "I am growing every day and welcoming new beginnings"
+      "affirmation": "I am growing every day and welcoming new beginnings",
+      "isMirrorNumber": true
     },
     {
       "number": "1111",
       "caption": "Make A Wish",
       "description": "You’re blessed and watched over by angels. Remain optimistic and have faith in your journey.",
-      "affirmation": "I am exactly where I am meant to be"
+      "affirmation": "I am exactly where I am meant to be",
+      "isMirrorNumber": true
     },
     {
       "number": "1212",
       "caption": "Positive Progress",
       "description": "Luck in love. Obstacles are being removed from your path.",
-      "affirmation": "I am on the right path, and every step moves me forward"
+      "affirmation": "I am on the right path, and every step moves me forward",
+      "isMirrorNumber": true
     }
   ]
 }
