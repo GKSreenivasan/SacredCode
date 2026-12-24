@@ -1,0 +1,52 @@
+{
+  "title": "Affirmations",
+  "shortDescription": "Practicing mindfulness",
+  "categories": [
+    "All",
+    "Confidence",
+    "Mindfulness",
+    "Self-Love",
+    "Career",
+    "Abundance",
+    "Health",
+    "Inner Peace"
+  ],
+  "affirmations": [
+    {
+      "category": "Confidence",
+      "affirmation": "I grow and improve every day.",
+      "audio": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Audio/peaceful-calm.mp3",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/01_golden_sea.jpg"
+    },
+    {
+      "category": "Inner Peace",
+      "affirmation": "I let go of all that no longer serves me.",
+      "audio": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Audio/uplifting.mp3",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/02_alpine_dawn.jpg"
+    },
+    {
+      "category": "",
+      "affirmation": "I have the power to create change.",
+      "audio": "",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/03_pastel_sky.jpg"
+    },
+    {
+      "category": "",
+      "affirmation": "Every day is full of potential.",
+      "audio": "",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/04_celestial_gold.jpg"
+    },
+    {
+      "category": "",
+      "affirmation": "I am capable of overcoming any challenge I face.",
+      "audio": "",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/05_forest_meadow.jpg"
+    },
+    {
+      "category": "",
+      "affirmation": "I am creative and inspired.",
+      "audio": "",
+      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/V1/Affirmations/Background/06_blossom_tree.jpg"
+    }
+  ]
+}
