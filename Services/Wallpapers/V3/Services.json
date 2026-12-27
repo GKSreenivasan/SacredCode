@@ -1,98 +1,132 @@
 {
-  "title": "வால்பேப்பர்",
+  "title": "Wallpaper",
   "categories": [
-    "எல்லாம்",
-    "கணபதி",
-    "முருகப்பெருமான்",
-    "ஐயப்பன்",
-    "சிவன்",
-    "லட்சுமி",
-    "சரஸ்வதி",
-    "பாலாம்பிகை",
-    "பகளாமுகி",
-    "ஸ்ரீ வராஹி",
-    "ஸ்ரீ துர்க்கை",
-    "விசாலாட்சி",
-    "மீனாட்சி",
-    "காமாட்சி",
-    "ஆஞ்சநேயர்"
+    "All",
+    "Runes",
+    "Sigil",
+    "Yantra"
   ],
   "wallpapers": [
     {
-      "name": "கணபதி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Ganesha.jpeg",
-      "category": "கணபதி"
+      "name": "Fehu",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/01_Fehu.png",
+      "category": "Runes"
     },
     {
-      "name": "முருகப்பெருமான்",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Vel.jpeg",
-      "category": "முருகப்பெருமான்"
+      "name": "Uruz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/02_Uruz.png",
+      "category": "Runes"
     },
     {
-      "name": "லட்சுமி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Lakshmi.jpeg",
-      "category": "லட்சுமி"
+      "name": "Thurisaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/03_Thurisaz.png",
+      "category": "Runes"
     },
     {
-      "name": "சரஸ்வதி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Saraswati.jpeg",
-      "category": "சரஸ்வதி"
+      "name": "Ansuz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/04_Ansuz.png",
+      "category": "Runes"
     },
     {
-      "name": "பகளாமுகி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Bagalamukhi.jpeg",
-      "category": "பகளாமுகி"
+      "name": "Raidho",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/05_Raidho.png",
+      "category": "Runes"
     },
     {
-      "name": "ஸ்ரீ வராஹி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Varahi.jpeg",
-      "category": "ஸ்ரீ வராஹி"
+      "name": "Kenaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/06_Kenaz.png",
+      "category": "Runes"
     },
     {
-      "name": "ஸ்ரீ துர்க்கை",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Durga.jpeg",
-      "category": "ஸ்ரீ துர்க்கை"
+      "name": "Gebo",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/07_Gebo.png",
+      "category": "Runes"
     },
 
     {
-      "name": "ஐயப்பன்",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Ayyappa.jpeg",
-      "category": "ஐயப்பன்"
+      "name": "Wunjo",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/08_Wunjo.png",
+      "category": "Runes"
     },
     {
-      "name": "பாலாம்பிகை",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Bala.jpeg",
-      "category": "பாலாம்பிகை"
+      "name": "Hagalaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/09_Hagalaz.png",
+      "category": "Runes"
     },
     {
-      "name": "காமாட்சி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/KanchiKamakshiAmman.jpeg",
-      "category": "காமாட்சி"
+      "name": "Nauthiz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/10_Nauthiz.png",
+      "category": "Runes"
     },
     {
-      "name": "மீனாட்சி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Meenatchi.jpeg",
-      "category": "மீனாட்சி"
+      "name": "Isa",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/11_Isa.png",
+      "category": "Runes"
     },
     {
-      "name": "முருகப்பெருமான்",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Skanda.jpeg",
-      "category": "முருகப்பெருமான்"
+      "name": "Jera",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/12_Jera.png",
+      "category": "Runes"
     },
     {
-      "name": "விசாலாட்சி",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Vishalakshi.jpeg",
-      "category": "விசாலாட்சி"
+      "name": "Eihwaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/13_Eihwaz.png",
+      "category": "Runes"
     },
     {
-      "name": "சிவன்",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Shiva.jpeg",
-      "category": "சிவன்"
+      "name": "Perthro",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/14_Perthro.png",
+      "category": "Runes"
     },
     {
-      "name": "ஆஞ்சநேயர்",
-      "url": "https://gksreenivasan.github.io/privacy/VersesApp/Wallpaper/Images/Hanuman.jpeg",
-      "category": "ஆஞ்சநேயர்"
+      "name": "Algiz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/15_Algiz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Sowilo",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/16_Sowilo.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Tiwaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/17_Tiwaz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Berkano",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/18_Berkano.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Ehwaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/19_Ehwaz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Mannaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/20_Mannaz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Laguz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/21_Laguz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Ingwaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Wallpapers/Images/dark/22_Ingwaz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Dagaz",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Services/Wallpapers/Images/dark/23_Dagaz.png",
+      "category": "Runes"
+    },
+    {
+      "name": "Othala",
+      "url": "https://gksreenivasan.github.io/SacredCode/Services/Services/Wallpapers/Images/dark/24_Othala.png",
+      "category": "Runes"
     }
   ]
 }
