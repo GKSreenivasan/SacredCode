@@ -1,52 +1,48 @@
 {
   "title": "Affirmations",
   "shortDescription": "Practicing mindfulness",
+  "playBackAudio": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Audio/peaceful-calm.mp3",
   "categories": [
-    "All",
-    "Confidence",
-    "Mindfulness",
-    "Self-Love",
-    "Career",
-    "Abundance",
-    "Health",
-    "Inner Peace"
+    {
+      "id": "01",
+      "name": "Confidence",
+      "icon": ""
+    },
+    {
+      "id": "02",
+      "name": "Mindfulness",
+      "icon": ""
+    },
+    {
+      "id": "03",
+      "name": "Abundance",
+      "icon": ""
+    }
   ],
   "affirmations": [
     {
-      "category": "Confidence",
-      "affirmation": "I grow and improve every day.",
-      "audio": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Audio/peaceful-calm.mp3",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/01_golden_sea.jpg"
+      "category": "01",
+      "affirmation": "I grow and improve every day."
     },
     {
-      "category": "Inner Peace",
-      "affirmation": "I let go of all that no longer serves me.",
-      "audio": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Audio/uplifting.mp3",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/02_alpine_dawn.jpg"
+      "category": "01",
+      "affirmation": "I let go of all that no longer serves me."
     },
     {
-      "category": "",
-      "affirmation": "I have the power to create change.",
-      "audio": "",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/03_pastel_sky.jpg"
+      "category": "02",
+      "affirmation": "I have the power to create change."
     },
     {
-      "category": "",
-      "affirmation": "Every day is full of potential.",
-      "audio": "",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/04_celestial_gold.jpg"
+      "category": "02",
+      "affirmation": "Every day is full of potential."
     },
     {
-      "category": "",
-      "affirmation": "I am capable of overcoming any challenge I face.",
-      "audio": "",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/05_forest_meadow.jpg"
+      "category": "03",
+      "affirmation": "I am capable of overcoming any challenge I face."
     },
     {
-      "category": "",
-      "affirmation": "I am creative and inspired.",
-      "audio": "",
-      "backgroundImage": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Background/06_blossom_tree.jpg"
+      "category": "03",
+      "affirmation": "I am creative and inspired."
     }
   ]
 }
