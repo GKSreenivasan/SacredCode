@@ -4,8 +4,68 @@
   "playBackAudio": "https://gksreenivasan.github.io/SacredCode/Services/Affirmations/Audio/peaceful-calm.mp3",
   "categories": [
     {
-      "id": "01",
-      "name": "Confidence",
+      "id": "15",
+      "name": "God",
+      "icon": ""
+    },
+    {
+      "id": "14",
+      "name": "Motivation",
+      "icon": ""
+    },
+    {
+      "id": "13",
+      "name": "Inspiration",
+      "icon": ""
+    },
+    {
+      "id": "12",
+      "name": "Happy Family",
+      "icon": ""
+    },
+    {
+      "id": "11",
+      "name": "Relationship",
+      "icon": ""
+    },
+    {
+      "id": "10",
+      "name": "Discipline & Action",
+      "icon": ""
+    },
+    {
+      "id": "09",
+      "name": "Growth & Mindset",
+      "icon": ""
+    },
+    {
+      "id": "08",
+      "name": "Depression",
+      "icon": ""
+    },
+    {
+      "id": "07",
+      "name": "Anxiety",
+      "icon": ""
+    },
+    {
+      "id": "06",
+      "name": "Work",
+      "icon": ""
+    },
+    {
+      "id": "05",
+      "name": "Self Love",
+      "icon": ""
+    },
+    {
+      "id": "04",
+      "name": "Daily Affirmations",
+      "icon": ""
+    },
+    {
+      "id": "03",
+      "name": "Abundance",
       "icon": ""
     },
     {
@@ -14,8 +74,8 @@
       "icon": ""
     },
     {
-      "id": "03",
-      "name": "Abundance",
+      "id": "01",
+      "name": "Confidence",
       "icon": ""
     }
   ],
@@ -29,20 +89,460 @@
       "affirmation": "I let go of all that no longer serves me."
     },
     {
-      "category": "02",
-      "affirmation": "I have the power to create change."
+      "category": "01",
+      "affirmation": "I trust myself to make good decisions."
+    },
+    {
+      "category": "01",
+      "affirmation": "I am confident in my abilities, and I keep sharpening them."
+    },
+    {
+      "category": "01",
+      "affirmation": "I am enough as I am, and I'm still growing."
+    },
+    {
+      "category": "01",
+      "affirmation": "I show up, do the work, and trust the process."
     },
     {
       "category": "02",
-      "affirmation": "Every day is full of potential."
+      "affirmation": "My breath is my life."
+    },
+    {
+      "category": "02",
+      "affirmation": "I am only alive in this moment."
+    },
+    {
+      "category": "02",
+      "affirmation": "I close my eyes and feel my breath."
+    },
+    {
+      "category": "02",
+      "affirmation": "I allow myself to connect with the present moment."
+    },
+    {
+      "category": "02",
+      "affirmation": "This moment is my life."
+    },
+    {
+      "category": "02",
+      "affirmation": "With each breath, I am inhaling calmness."
+    },
+    {
+      "category": "02",
+      "affirmation": "I am relaxing my body with each breath"
     },
     {
       "category": "03",
-      "affirmation": "I am capable of overcoming any challenge I face."
+      "affirmation": "Money and opportunities flow to me in expected and unexpected ways."
     },
     {
       "category": "03",
-      "affirmation": "I am creative and inspired."
+      "affirmation": "My life is rich in opportunities, and I am open to receiving them."
+    },
+    {
+      "category": "03",
+      "affirmation": "I receive abundantly and give abundantly."
+    },
+    {
+      "category": "03",
+      "affirmation": "I release fear, resistance, and old habits that block my financial growth."
+    },
+    {
+      "category": "03",
+      "affirmation": "I am at peace with having more and can handle success with grace."
+    },
+    {
+      "category": "04",
+      "affirmation": "I am capable of achieving my goals."
+    },
+    {
+      "category": "04",
+      "affirmation": "I radiate love and positivity."
+    },
+    {
+      "category": "04",
+      "affirmation": "I am worthy of love and respect."
+    },
+    {
+      "category": "04",
+      "affirmation": "I am capable of facing any challenges that come my way."
+    },
+    {
+      "category": "04",
+      "affirmation": "I am growing at my own pace."
+    },
+    {
+      "category": "04",
+      "affirmation": "I am allowed to ask for what I need. "
+    },
+    {
+      "category": "04",
+      "affirmation": "I am safe and surrounded by love and support. "
+    },
+    {
+      "category": "04",
+      "affirmation": "I am valued and helpful. "
+    },
+    {
+      "category": "04",
+      "affirmation": "I belong here, and I deserve to take up space."
+    },
+    {
+      "category": "04",
+      "affirmation": "I practice gratitude for all that I have, and all that is yet to come."
+    },
+    {
+      "category": "08",
+      "affirmation": "I am open to healing."
+    },
+    {
+      "category": "08",
+      "affirmation": "I can lean on others for support. "
+    },
+    {
+      "category": "08",
+      "affirmation": "I treat myself with loving kindness."
+    },
+    {
+      "category": "08",
+      "affirmation": "My past does not define me."
+    },
+    {
+      "category": "08",
+      "affirmation": "This darkness won’t last forever. "
+    },
+    {
+      "category": "08",
+      "affirmation": "I am resilient in the face of any challenge."
+    },
+    {
+      "category": "08",
+      "affirmation": "I am in charge of my life and my happiness. "
+    },
+    {
+      "category": "08",
+      "affirmation": "Not everybody will understand my situation and it is okay. "
+    },
+    {
+      "category": "08",
+      "affirmation": "I have made it this far, I won’t stop now."
+    },
+    {
+      "category": "08",
+      "affirmation": "I am needed."
+    },
+    {
+      "category": "07",
+      "affirmation": "I am resilient; I can make it through a difficult time."
+    },
+    {
+      "category": "07",
+      "affirmation": "I am not my anxiety."
+    },
+    {
+      "category": "07",
+      "affirmation": "I take things one day at a time. "
+    },
+    {
+      "category": "07",
+      "affirmation": "I inhale the good and exhale the bad."
+    },
+    {
+      "category": "07",
+      "affirmation": "This feeling is only temporary."
+    },
+    {
+      "category": "07",
+      "affirmation": "I have survived my anxiety before and I will survive it again now."
+    },
+    {
+      "category": "07",
+      "affirmation": "The peace that I need is inside me."
+    },
+    {
+      "category": "07",
+      "affirmation": "I am relaxing each part of my body."
+    },
+    {
+      "category": "07",
+      "affirmation": "I trust myself."
+    },
+    {
+      "category": "07",
+      "affirmation": "I am safe and in control."
+    },
+    {
+      "category": "06",
+      "affirmation": "I set achievable goals for the work and growth I desire today."
+    },
+    {
+      "category": "06",
+      "affirmation": "I deserve success, as I define it."
+    },
+    {
+      "category": "06",
+      "affirmation": "My mental health is a priority."
+    },
+    {
+      "category": "06",
+      "affirmation": "I’m proud of how far I have come."
+    },
+    {
+      "category": "06",
+      "affirmation": "My worth isn’t based on my productivity."
+    },
+    {
+      "category": "06",
+      "affirmation": "My employer and coworkers value and appreciate me."
+    },
+    {
+      "category": "06",
+      "affirmation": "I attract success and abundance in my work."
+    },
+    {
+      "category": "06",
+      "affirmation": "I radiate positive energy in all my interactions."
+    },
+    {
+      "category": "06",
+      "affirmation": "My mind is clear and my focus is unwavering."
+    },
+    {
+      "category": "06",
+      "affirmation": "I am in control of my reactions to stressful situations."
+    },
+    {
+      "category": "09",
+      "affirmation": "I prioritize growth over perfection."
+    },
+    {
+      "category": "09",
+      "affirmation": "I'm learning from every experience, including setbacks."
+    },
+    {
+      "category": "09",
+      "affirmation": "I give myself space to grow and adapt."
+    },
+    {
+      "category": "09",
+      "affirmation": "I can take things one step at a time."
+    },
+    {
+      "category": "10",
+      "affirmation": "I set one realistic goal today and follow through."
+    },
+    {
+      "category": "10",
+      "affirmation": "I'm in control of my responses."
+    },
+    {
+      "category": "10",
+      "affirmation": "Steady progress counts more than waiting for the ideal moment."
+    },
+    {
+      "category": "10",
+      "affirmation": "I do hard things outside my comfort zone to build real confidence."
+    },
+    {
+      "category": "11",
+      "affirmation": "I enjoy spending time with you."
+    },
+    {
+      "category": "11",
+      "affirmation": "I feel better after talking with you."
+    },
+    {
+      "category": "11",
+      "affirmation": "You make this ordinary day better."
+    },
+    {
+      "category": "11",
+      "affirmation": "I feel comfortable being myself with you."
+    },
+    {
+      "category": "11",
+      "affirmation": "I love hearing your perspective."
+    },
+    {
+      "category": "11",
+      "affirmation": "I love doing life with you."
+    },
+    {
+      "category": "11",
+      "affirmation": "You make me smile."
+    },
+    {
+      "category": "11",
+      "affirmation": "I feel safe with you."
+    },
+    {
+      "category": "11",
+      "affirmation": "I love being close to you."
+    },
+    {
+      "category": "11",
+      "affirmation": "I love the life we're building."
+    },
+    {
+      "category": "12",
+      "affirmation": "We are grateful for each other's presence in our lives."
+    },
+    {
+      "category": "12",
+      "affirmation": "Our home is filled with laughter, love, and joy."
+    },
+    {
+      "category": "12",
+      "affirmation": "My family deserves happiness, and I am grateful for the bond we share."
+    },
+    {
+      "category": "12",
+      "affirmation": "We cherish the time we spend together and create happy memories that last."
+    },
+    {
+      "category": "12",
+      "affirmation": "Our family is a safe, nurturing environment where everyone feels welcomed and loved."
+    },
+    {
+      "category": "12",
+      "affirmation": "Our home is a place of peace, comfort, and reassurance."
+    },
+    {
+      "category": "12",
+      "affirmation": "My love for my family is unconditional, and we accept one another as we are."
+    },
+    {
+      "category": "12",
+      "affirmation": "We communicate openly, honestly, and with compassion."
+    },
+    {
+      "category": "12",
+      "affirmation": "Sometimes we disagree or stress each other, and we work through concerns together."
+    },
+    {
+      "category": "12",
+      "affirmation": "Our family is a place of forgiveness, patience, and understanding."
+    },
+    {
+      "category": "15",
+      "affirmation": "God is working things together for my good, and I can trust the timing and process of my life."
+    },
+    {
+      "category": "15",
+      "affirmation": "I am provided for, and God will satisfy what I truly need."
+    },
+    {
+      "category": "15",
+      "affirmation": "Worry does not have the final word; God's peace guards my heart and mind."
+    },
+    {
+      "category": "15",
+      "affirmation": "I am deeply loved, forgiven, and not defined by my past"
+    },
+    {
+      "category": "15",
+      "affirmation": "When I feel worn down, God is my helper and my strength"
+    },
+    {
+      "category": "15",
+      "affirmation": "God directs my steps and brings to fulfillment the good work started in me"
+    },
+    {
+      "category": "15",
+      "affirmation": "Even in hard seasons or uncertainty, I am not alone."
+    },
+    {
+      "category": "15",
+      "affirmation": "My dreams are coming true"
+    },
+    {
+      "category": "15",
+      "affirmation": "My prayers are being answered"
+    },
+    {
+      "category": "15",
+      "affirmation": "My faith grows exponentially every day"
+    },
+    {
+      "category": "14",
+      "affirmation": "Every step I take brings me closer to my goals."
+    },
+    {
+      "category": "14",
+      "affirmation": "I am motivated, focused, and determined."
+    },
+    {
+      "category": "14",
+      "affirmation": "I embrace challenges as opportunities for growth."
+    },
+    {
+      "category": "14",
+      "affirmation": "I have everything I need to succeed."
+    },
+    {
+      "category": "14",
+      "affirmation": "I am a constant work in progress, and I embrace my journey."
+    },
+    {
+      "category": "14",
+      "affirmation": "I am willing to take the first step."
+    },
+    {
+      "category": "14",
+      "affirmation": "I am in control of how I respond to life."
+    },
+    {
+      "category": "14",
+      "affirmation": "I attract success and abundance into my life."
+    },
+    {
+      "category": "14",
+      "affirmation": "I radiate confidence and self-assuredness."
+    },
+    {
+      "category": "14",
+      "affirmation": "I am a magnet for positive energy and opportunities."
+    },
+    {
+      "category": "13",
+      "affirmation": "I listen to the wisdom that arises from my inner silence."
+    },
+    {
+      "category": "13",
+      "affirmation": "There is an infinite galaxy of potential within me."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am the captain of my ship, sailing through life with vitality."
+    },
+    {
+      "category": "13",
+      "affirmation": "I embody strength, grace, and confidence."
+    },
+    {
+      "category": "13",
+      "affirmation": "I meet self-doubt with care and wisdom."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am at peace with my past and excited about my future."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am open to new experiences and adventures."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am grateful for the goodness this life provides me."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am constantly learning and growing."
+    },
+    {
+      "category": "13",
+      "affirmation": "I am the master of my own happiness."
     }
   ]
 }
